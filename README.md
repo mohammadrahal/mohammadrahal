@@ -2,13 +2,13 @@
 🌱 Front End Developer at LeLabo Digital, building with React, Next.js & WordPress  
 🎓 Studying Management Information Systems (MIS) @ JUCT University  
 💻 Stack: React · Next.js · TypeScript · Tailwind CSS · Supabase · WordPress · WooCommerce  
-🚀 Currently building **Rahal Radar**, a personal dashboard OS for job tracking, learning & content  
+🚀 Currently building **Indexbyrahal**, a personal dashboard OS for job tracking, learning & content  
 🌍 Working toward relocating to Germany  
 📫 Reach me at hello@mohammadrahal.com
 
 ### 🌐 Socials
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammadrahal/)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=instagram&logoColor=white)](https://instagram.com/byrahal)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=instagram&logoColor=white)](https://instagram.com/byrahal.dev)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?logo=vercel&logoColor=white)](https://mohammadrahal.com)
 
 ### 📊 GitHub Stats
