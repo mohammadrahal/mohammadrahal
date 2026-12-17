@@ -1,8 +1,10 @@
+<!-- Palette: page #080A0F · surface #101624 · accent coral #FF8C61 · ink #F1F5F9 / #94A3B8 -->
+
 # Mohammad Rahal
 
-### Frontend Developer. From the handshake to the pixel.
+> ### Frontend Developer. From the handshake to the pixel.
 
-Frontend developer based in Tyre, Lebanon, with ~3 years of professional experience building fast, accessible interfaces in React, Next.js and WordPress. I take projects from the first conversation all the way to shipped product: design systems, performance, SEO and the small details that make an interface feel considered.
+Frontend developer based in Tyre, Lebanon, with ~2 years of professional experience building fast, accessible interfaces in React, Next.js and WordPress. I take projects from the first conversation all the way to shipped product: design systems, performance, SEO and the small details that make an interface feel considered.
 
 Currently freelancing and open to full-time Frontend / Next.js roles. Working toward relocating to Germany.
 
@@ -14,40 +16,39 @@ Currently freelancing and open to full-time Frontend / Next.js roles. Working to
 
 ### Tech Stack
 
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?logo=tailwindcss&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?logo=wordpress&logoColor=white)
-![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?logo=woocommerce&logoColor=white)
+![React](https://img.shields.io/badge/React-101624?style=flat&logo=react&logoColor=FF8C61&labelColor=080A0F)
+![Next.js](https://img.shields.io/badge/Next.js-101624?style=flat&logo=nextdotjs&logoColor=FF8C61&labelColor=080A0F)
+![TypeScript](https://img.shields.io/badge/TypeScript-101624?style=flat&logo=typescript&logoColor=FF8C61&labelColor=080A0F)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-101624?style=flat&logo=tailwindcss&logoColor=FF8C61&labelColor=080A0F)
+![Supabase](https://img.shields.io/badge/Supabase-101624?style=flat&logo=supabase&logoColor=FF8C61&labelColor=080A0F)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-101624?style=flat&logo=postgresql&logoColor=FF8C61&labelColor=080A0F)
+![Node.js](https://img.shields.io/badge/Node.js-101624?style=flat&logo=nodedotjs&logoColor=FF8C61&labelColor=080A0F)
+![WordPress](https://img.shields.io/badge/WordPress-101624?style=flat&logo=wordpress&logoColor=FF8C61&labelColor=080A0F)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-101624?style=flat&logo=woocommerce&logoColor=FF8C61&labelColor=080A0F)
 
 ### Featured Work
 
-**[Gen-D Rights](https://gen-drights.org)** — Bilingual EN/AR digital rights education platform for MENA youth. Next.js, Supabase, Tailwind, Cloudflare, GA4. Reaching 22+ countries with a 96% ISR cache hit rate and a 95% SEO health score.
+**[Gen-D Rights](https://gen-drights.org)** &nbsp;·&nbsp; Bilingual EN/AR digital rights education platform for MENA youth. Next.js, Supabase, Tailwind, Cloudflare, GA4. Reaching 22+ countries with a 96% ISR cache hit rate and a 95% SEO health score.
 
-**Branchly** — Multi-branch inventory and retail POS dashboard for a fashion retailer with 3 branches. Role-based access, stock transfers, invoicing, replenishment and analytics, with Claude connected over MCP for business insights.
+**Branchly** &nbsp;·&nbsp; Multi-branch inventory and retail POS dashboard for a fashion retailer with 3 branches. Role-based access, stock transfers, invoicing, replenishment and analytics, with Claude connected over MCP for business insights.
 
-**Car Marketplace** — A car listing and ecommerce platform built to demonstrate backend depth: API design, data modeling, auth and roles, query optimization, and a full online checkout. Node.js + PostgreSQL with a custom CMS.
+**Car Marketplace** &nbsp;·&nbsp; A car listing and ecommerce platform built to demonstrate backend depth: API design, data modeling, auth and roles, query optimization, and a full online checkout. Node.js + PostgreSQL with a custom CMS.
 
-**3D PC Lab** — Interactive "assemble a real computer" simulator. Users build a PC part by part and learn what each component does. React (Vite) + react-three-fiber, with 3D models made in Spline.
+**3D PC Lab** &nbsp;·&nbsp; Interactive "assemble a real computer" simulator. Users build a PC part by part and learn what each component does. React (Vite) + react-three-fiber, with 3D models made in Spline.
 
-**AI Explainer Videos** — Frontend-heavy tool that turns a question into a short animated explainer, with model-driven scenes.
-
-### Portfolio
+**AI Explainer Videos** &nbsp;·&nbsp; Frontend-heavy tool that turns a question into a short animated explainer, with model-driven scenes.
 
 More case studies at **[mohammadrahal.com](https://mohammadrahal.com)**
 
 ### GitHub Stats
 
-![Stats](https://github-readme-stats.vercel.app/api?username=mohammadrahal&theme=dark&hide_border=true&include_all_commits=true&count_private=false)
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=mohammadrahal&theme=dark&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mohammadrahal&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
+![Stats](https://github-readme-stats.vercel.app/api?username=mohammadrahal&hide_border=true&include_all_commits=true&count_private=false&title_color=FF8C61&icon_color=FF8C61&text_color=F1F5F9&bg_color=080A0F)
+![Streak](https://github-readme-streak-stats.herokuapp.com/?user=mohammadrahal&hide_border=true&background=080A0F&stroke=101624&ring=FF8C61&fire=FF8C61&currStreakLabel=FF8C61&sideLabels=F1F5F9&dates=94A3B8&currStreakNum=F1F5F9&sideNums=F1F5F9)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mohammadrahal&hide_border=true&include_all_commits=true&count_private=false&layout=compact&title_color=FF8C61&text_color=F1F5F9&bg_color=080A0F)
 
 ### Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammadrahal/)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=instagram&logoColor=white)](https://instagram.com/mohammadrahal.dev/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?logo=vercel&logoColor=white)](https://mohammadrahal.com/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF8C61?style=flat&logo=vercel&logoColor=080A0F&labelColor=080A0F)](https://mohammadrahal.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-101624?style=flat&logo=linkedin&logoColor=FF8C61&labelColor=080A0F)](https://www.linkedin.com/in/mohammadrahal/)
+[![Instagram](https://img.shields.io/badge/Instagram-101624?style=flat&logo=instagram&logoColor=FF8C61&labelColor=080A0F)](https://instagram.com/mohammadrahal.dev/)
+[![Email](https://img.shields.io/badge/Email-101624?style=flat&logo=gmail&logoColor=FF8C61&labelColor=080A0F)](mailto:hello@mohammadrahal.com)
